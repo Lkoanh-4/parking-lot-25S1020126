@@ -27,4 +27,4 @@ def xem_bai_xe():
             f"Biển số: {xe['bien_so']} | Loại xe: {xe['loai']} | Giờ vào: {xe['gio_vao']}"
         )
 
-
+    return SUC_CHUA - len(bai_xe)
