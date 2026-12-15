@@ -18,5 +18,13 @@ def lay_xe(bien_so, gio_ra):
  
  
 if __name__ == "__main__": 
-    print("Quản lý nhà gửi xe") 
-    
+    print("Quản lý nhà gửi xe")
+
+def xem_bai_xe():
+    """In từng xe trong bãi gồm biển số, loại xe, giờ vào; trả về số chỗ còn trống."""
+    for xe in bai_xe:
+        print(
+            f"Biển số: {xe['bien_so']} | Loại xe: {xe['loai']} | Giờ vào: {xe['gio_vao']}"
+        )
+
+    return SUC_CHUA - len(bai_xe)
